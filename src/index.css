@@ -11,3 +11,111 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* TO-DO */
+
+* {
+  margin : 0;
+  padding : 0;
+}
+
+button { 
+  text-align: center;
+  align-items: center;
+  padding : 13px 16px 13px;
+  
+
+  background-color: rgb(92, 181, 245);
+
+  color : white;
+  font-size: 18px;
+  font-family: sans-serif;
+
+  border : none;
+  border-radius: 7px;
+}
+button:hover {
+  background-color: rgb(43, 132, 196);
+  cursor: pointer;
+}
+
+.buttons {
+  text-align: center;
+}
+
+.headerBox {
+  text-align: center;
+}
+
+.movieExplBox {
+  font-size: 23px;
+  padding : 45px;
+  font-family: sans-serif;
+
+  color :white;
+  background-color: rgb(47, 61, 76);
+  
+}
+
+.searchAndSortBox {
+  padding : 20px;
+  background-color: rgb(55, 71, 93);
+}
+
+.inputBox {
+  padding : 10px;
+  border-radius: 8px;
+  font-size: 100%;
+}
+
+.sortByBox {
+  padding : 10px;
+  border-radius: 8px;
+  font-size: 100%;
+}
+
+
+
+.movieBox {
+  display : grid;
+  /* width : 100%; */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 280px));
+  justify-content: center;
+  gap : 10px;
+}
+
+
+.movieCard h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.movieCard p {
+  margin-top : 15px;
+}
+
+.movieCard {
+  margin : 10px;
+  padding : 20px;
+
+  text-align: center;
+  font-family: sans-serif;
+
+  /* border : lightgrey 1px solid; */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  background: white;
+}
+
+.buttons {
+  padding-top : 40px;
+  padding-bottom: 5px;
+
+  font-family: sans-serif;
+}
+
+.buttons span {
+  padding : 10px
+}
+
