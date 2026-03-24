@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CPSC-349-Homework-3/static/css/main.aa23712d.css",
+    "main.js": "/CPSC-349-Homework-3/static/js/main.301330f4.js",
+    "static/js/453.8e8f3d1d.chunk.js": "/CPSC-349-Homework-3/static/js/453.8e8f3d1d.chunk.js",
+    "index.html": "/CPSC-349-Homework-3/index.html",
+    "main.aa23712d.css.map": "/CPSC-349-Homework-3/static/css/main.aa23712d.css.map",
+    "main.301330f4.js.map": "/CPSC-349-Homework-3/static/js/main.301330f4.js.map",
+    "453.8e8f3d1d.chunk.js.map": "/CPSC-349-Homework-3/static/js/453.8e8f3d1d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.aa23712d.css",
+    "static/js/main.301330f4.js"
+  ]
+}
